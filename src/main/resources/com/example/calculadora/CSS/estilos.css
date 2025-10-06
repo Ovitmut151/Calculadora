@@ -1,0 +1,59 @@
+.root {
+    -fx-background-color: #1a2030;
+}
+
+.grid-pane {
+    -fx-hgap: 2;
+    -fx-vgap: 2;
+    -fx-padding: 5;
+}
+
+.display {
+    -fx-font-size: 4em;
+    -fx-text-fill: white;
+    -fx-font-family: "Segoe UI Semibold", Arial, sans-serif;
+    -fx-background-color: transparent;
+    -fx-alignment: CENTER_RIGHT;
+    -fx-padding: 0 10 0 10;
+}
+
+.button {
+    -fx-font-size: 1.3em;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-text-fill: white;
+    -fx-background-radius: 6px;
+    -fx-border-radius: 6px;
+    -fx-border-width: 0;
+    -fx-pref-width: 70;
+    -fx-pref-height: 20;
+}
+
+.button-standard {
+    -fx-background-color: #363b4c;
+}
+.button-standard:hover {
+    -fx-background-color: #414141;
+}
+.button-standard:armed {
+    -fx-background-color: #505050;
+}
+
+.button-function {
+    -fx-background-color: #2d3243;
+}
+.button-function:hover {
+    -fx-background-color: #4A4A4A;
+}
+.button-function:armed {
+    -fx-background-color: #595959;
+}
+
+.button-equals {
+    -fx-background-color: #4cc2ff;
+}
+.button-equals:hover {
+    -fx-background-color: #5F9FEA;
+}
+.button-equals:armed {
+    -fx-background-color: #3C82D3;
+}
